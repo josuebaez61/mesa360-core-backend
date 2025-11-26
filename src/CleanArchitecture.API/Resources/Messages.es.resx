@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  
+  <!-- Success Messages -->
+  <data name="SUCCESS_ROLE_DELETED" xml:space="preserve">
+    <value>Rol eliminado exitosamente</value>
+  </data>
+  <data name="SUCCESS_EMAIL_VERIFIED" xml:space="preserve">
+    <value>Verificación de cambio de correo exitosa</value>
+  </data>
+  <data name="SUCCESS_USER_CREATED" xml:space="preserve">
+    <value>Usuario creado exitosamente</value>
+  </data>
+  <data name="SUCCESS_USER_UPDATED" xml:space="preserve">
+    <value>Usuario actualizado exitosamente</value>
+  </data>
+  <data name="SUCCESS_USER_DELETED" xml:space="preserve">
+    <value>Usuario eliminado exitosamente</value>
+  </data>
+  <data name="SUCCESS_LOGIN_SUCCESSFUL" xml:space="preserve">
+    <value>Inicio de sesión exitoso</value>
+  </data>
+  <data name="SUCCESS_LOGOUT_SUCCESSFUL" xml:space="preserve">
+    <value>Cierre de sesión exitoso</value>
+  </data>
+  <data name="SUCCESS_PASSWORD_CHANGED" xml:space="preserve">
+    <value>Contraseña cambiada exitosamente</value>
+  </data>
+  <data name="SUCCESS_PASSWORD_RESET_CODE_SENT" xml:space="preserve">
+    <value>Código de restablecimiento de contraseña enviado</value>
+  </data>
+  <data name="SUCCESS_PASSWORD_RESET_SUCCESSFUL" xml:space="preserve">
+    <value>Contraseña restablecida exitosamente</value>
+  </data>
+  <data name="SUCCESS_EMAIL_SENT" xml:space="preserve">
+    <value>Correo enviado exitosamente</value>
+  </data>
+  <data name="SUCCESS_EMAIL_CHANGE_VERIFICATION_SENT" xml:space="preserve">
+    <value>Verificación de cambio de correo enviada</value>
+  </data>
+  <data name="SUCCESS_EMAIL_CHANGED" xml:space="preserve">
+    <value>Correo cambiado exitosamente</value>
+  </data>
+  <data name="SUCCESS_TOKEN_REFRESHED" xml:space="preserve">
+    <value>Token actualizado exitosamente</value>
+  </data>
+  <data name="SUCCESS_TEST_EMAIL_SENT" xml:space="preserve">
+    <value>Correo de prueba {0} enviado exitosamente</value>
+  </data>
+  <data name="SUCCESS_USERS_RETRIEVED" xml:space="preserve">
+    <value>Usuarios obtenidos exitosamente</value>
+  </data>
+  <data name="SUCCESS_ROLE_PERMISSIONS_UPDATED" xml:space="preserve">
+    <value>Permisos del rol actualizados exitosamente</value>
+  </data>
+  <data name="SUCCESS_USER_ROLES_UPDATED" xml:space="preserve">
+    <value>Roles del usuario actualizados exitosamente</value>
+  </data>
+  <data name="SUCCESS_ROLE_ASSIGNED_TO_USER" xml:space="preserve">
+    <value>Rol asignado al usuario exitosamente</value>
+  </data>
+  
+  <!-- Error Messages -->
+  <data name="ERROR_INVALID_TEST_EMAIL_TYPE" xml:space="preserve">
+    <value>Tipo de correo inválido</value>
+  </data>
+  <data name="ERROR_EMAIL_VERIFICATION_CODE_EXPIRED" xml:space="preserve">
+    <value>El código de verificación de correo ha expirado</value>
+  </data>
+  <data name="ERROR_USER_NOT_FOUND" xml:space="preserve">
+    <value>Usuario no encontrado</value>
+  </data>
+  <data name="ERROR_INVALID_CREDENTIALS" xml:space="preserve">
+    <value>Email/nombre de usuario o contraseña inválidos</value>
+  </data>
+  <data name="ERROR_ACCOUNT_DEACTIVATED" xml:space="preserve">
+    <value>La cuenta está desactivada</value>
+  </data>
+  <data name="ERROR_USER_ALREADY_EXISTS" xml:space="preserve">
+    <value>El usuario ya existe</value>
+  </data>
+  <data name="ERROR_INVALID_PASSWORD" xml:space="preserve">
+    <value>Contraseña inválida</value>
+  </data>
+  <data name="ERROR_INVALID_REFRESH_TOKEN" xml:space="preserve">
+    <value>La sesión ha expirado. Por favor, vuelva a iniciar sesión.</value>
+  </data>
+  <data name="ERROR_PASSWORD_RESET_CODE_INVALID" xml:space="preserve">
+    <value>Código de restablecimiento de contraseña inválido</value>
+  </data>
+  <data name="ERROR_PASSWORD_RESET_CODE_EXPIRED" xml:space="preserve">
+    <value>El código de restablecimiento de contraseña ha expirado</value>
+  </data>
+  <data name="ERROR_PASSWORD_RESET_CODE_ALREADY_USED" xml:space="preserve">
+    <value>El código de restablecimiento de contraseña ya ha sido utilizado</value>
+  </data>
+  <data name="ERROR_CURRENT_PASSWORD_INCORRECT" xml:space="preserve">
+    <value>La contraseña actual es incorrecta</value>
+  </data>
+  <data name="ERROR_PASSWORD_CHANGE_FAILED" xml:space="preserve">
+    <value>Error al cambiar la contraseña</value>
+  </data>
+  <data name="ERROR_PASSWORD_CHANGE_NOT_REQUIRED" xml:space="preserve">
+    <value>El usuario no necesita cambiar la contraseña</value>
+  </data>
+  <data name="ERROR_INSUFFICIENT_PERMISSIONS" xml:space="preserve">
+    <value>Permisos insuficientes. Requerido: {0}</value>
+  </data>
+  <data name="ERROR_ROLE_NOT_FOUND" xml:space="preserve">
+    <value>Rol no encontrado: {0}</value>
+  </data>
+  <data name="ERROR_ROLE_NOT_FOUND_BY_ID" xml:space="preserve">
+    <value>Rol no encontrado con ID: {0}</value>
+  </data>
+  <data name="ERROR_ROLE_ALREADY_EXISTS" xml:space="preserve">
+    <value>El rol ya existe: {0}</value>
+  </data>
+  <data name="ERROR_PERMISSION_NOT_FOUND" xml:space="preserve">
+    <value>Permiso no encontrado: {0}</value>
+  </data>
+  <data name="ERROR_PERMISSION_NOT_FOUND_BY_ID" xml:space="preserve">
+    <value>Permiso no encontrado con ID: {0}</value>
+  </data>
+  <data name="ERROR_PERMISSION_ALREADY_EXISTS" xml:space="preserve">
+    <value>El permiso ya existe: {0}</value>
+  </data>
+  <data name="ERROR_USER_NOT_IN_ROLE" xml:space="preserve">
+    <value>El usuario {0} no está en el rol {1}</value>
+  </data>
+  <data name="ERROR_ROLE_PERMISSION_NOT_FOUND" xml:space="preserve">
+    <value>El rol {0} no tiene el permiso {1}</value>
+  </data>
+  <data name="ERROR_INVALID_TOKEN" xml:space="preserve">
+    <value>Token inválido o expirado</value>
+  </data>
+  <data name="ERROR_EMAIL_NOT_CONFIRMED" xml:space="preserve">
+    <value>Correo no confirmado</value>
+  </data>
+  <data name="ERROR_VALIDATION_FAILED" xml:space="preserve">
+    <value>Error de validación</value>
+  </data>
+  <data name="ERROR_UNAUTHORIZED" xml:space="preserve">
+    <value>No autorizado</value>
+  </data>
+  <data name="ERROR_FORBIDDEN" xml:space="preserve">
+    <value>Acceso denegado</value>
+  </data>
+  <data name="ERROR_INTERNAL_SERVER_ERROR" xml:space="preserve">
+    <value>Error interno del servidor</value>
+  </data>
+  <data name="ERROR_DATABASE_ERROR" xml:space="preserve">
+    <value>Error de base de datos</value>
+  </data>
+  <data name="ERROR_EMAIL_SENDING_FAILED" xml:space="preserve">
+    <value>Error al enviar el correo</value>
+  </data>
+  <data name="ERROR_TEST_EMAIL_FAILED" xml:space="preserve">
+    <value>Error al enviar correo de prueba: {0}</value>
+  </data>
+  <data name="ERROR_EMAIL_ALREADY_EXISTS" xml:space="preserve">
+    <value>El correo ya existe</value>
+  </data>
+  <data name="ERROR_EMAIL_CHANGE_VERIFICATION_CODE_INVALID" xml:space="preserve">
+    <value>Código de verificación de cambio de correo inválido</value>
+  </data>
+  <data name="ERROR_EMAIL_CHANGE_VERIFICATION_CODE_EXPIRED" xml:space="preserve">
+    <value>El código de verificación de cambio de correo ha expirado</value>
+  </data>
+  <data name="ERROR_EMAIL_CHANGE_VERIFICATION_CODE_ALREADY_USED" xml:space="preserve">
+    <value>El código de verificación de cambio de correo ya ha sido utilizado</value>
+  </data>
+  <data name="ERROR_INVALID_OPERATION" xml:space="preserve">
+    <value>Operación inválida</value>
+  </data>
+  <data name="ERROR_EMAIL_CANNOT_BE_THE_SAME_AS_CURRENT" xml:space="preserve">
+    <value>El nuevo correo '{0}' no puede ser el mismo que el actual.</value>
+  </data>
+  <data name="ERROR_MUST_CHANGE_PASSWORD" xml:space="preserve">
+    <value>Debes cambiar tu contraseña antes de continuar</value>
+  </data>
+    <data name="ERROR_VALIDATION_FAILED" xml:space="preserve">
+    <value>Error de validación</value>
+  </data>
+  
+  <!-- Validation Messages -->
+  <data name="VALIDATION_REQUIRED_FIELD" xml:space="preserve">
+    <value>El campo '{0}' es requerido</value>
+  </data>
+  <data name="VALIDATION_INVALID_EMAIL_FORMAT" xml:space="preserve">
+    <value>Formato de correo inválido</value>
+  </data>
+  <data name="VALIDATION_PASSWORD_TOO_WEAK" xml:space="preserve">
+    <value>La contraseña no cumple con los requisitos de seguridad</value>
+  </data>
+  <data name="VALIDATION_INVALID_DATE_OF_BIRTH" xml:space="preserve">
+    <value>Fecha de nacimiento inválida</value>
+  </data>
+  <data name="VALIDATION_INVALID_AGE" xml:space="preserve">
+    <value>Edad inválida. Debe estar entre 13 y 120 años</value>
+  </data>
+  <data name="VALIDATION_USERNAME_TOO_SHORT" xml:space="preserve">
+    <value>El nombre de usuario debe tener al menos {0} caracteres</value>
+  </data>
+  <data name="VALIDATION_USERNAME_TOO_LONG" xml:space="preserve">
+    <value>El nombre de usuario debe tener como máximo {0} caracteres</value>
+  </data>
+  <data name="VALIDATION_INVALID_USERNAME_FORMAT" xml:space="preserve">
+    <value>Formato de nombre de usuario inválido. Solo se permiten letras, números y guiones bajos</value>
+  </data>
+  <data name="VALIDATION_INVALID_PAGINATION_PARAMETERS" xml:space="preserve">
+    <value>Parámetros de paginación inválidos</value>
+  </data>
+  <data name="VALIDATION_NEW_PASSWORD_REQUIRED" xml:space="preserve">
+    <value>La contraseña nueva es requerida</value>
+  </data>
+  <data name="VALIDATION_NEW_PASSWORD_MIN_LENGTH" xml:space="preserve">
+    <value>La contraseña nueva debe tener al menos {0} caracteres</value>
+  </data>
+  <data name="VALIDATION_NEW_PASSWORD_REGEX" xml:space="preserve">
+    <value>La contraseña nueva debe contener al menos una letra minúscula, una letra mayúscula, un número y un carácter especial</value>
+  </data>
+  
+  <!-- Email Subject Messages -->
+  <data name="EMAIL_EMAIL_CHANGE_VERIFICATION_SUBJECT" xml:space="preserve">
+    <value>Verifica tu Cambio de Correo</value>
+  </data>
+  <data name="EMAIL_EMAIL_CHANGE_CONFIRMATION_SUBJECT" xml:space="preserve">
+    <value>Correo Cambiado Exitosamente</value>
+  </data>
+  <data name="EMAIL_PASSWORD_RESET_SUBJECT" xml:space="preserve">
+    <value>Código de Restablecimiento de Contraseña</value>
+  </data>
+  <data name="EMAIL_WELCOME_SUBJECT" xml:space="preserve">
+    <value>Bienvenido a Clean Architecture</value>
+  </data>
+  <data name="EMAIL_PASSWORD_CHANGED_SUBJECT" xml:space="preserve">
+    <value>Contraseña Cambiada Exitosamente</value>
+  </data>
+  <data name="TEMPORARY_PASSWORD_SUBJECT" xml:space="preserve">
+    <value>Cuenta Creada - Contraseña Temporal</value>
+  </data>
+  
+  <!-- Subject Messages -->
+  <data name="SUBJECT_PASSWORD_RESET" xml:space="preserve">
+    <value>Código de Restablecimiento de Contraseña</value>
+  </data>
+  <data name="SUBJECT_EMAIL_CHANGE_VERIFICATION" xml:space="preserve">
+    <value>Verifica tu Cambio de Correo</value>
+  </data>
+  <data name="SUBJECT_EMAIL_CHANGE_CONFIRMATION" xml:space="preserve">
+    <value>Correo Cambiado Exitosamente</value>
+  </data>
+  <data name="SUBJECT_WELCOME" xml:space="preserve">
+    <value>Bienvenido a Clean Architecture</value>
+  </data>
+  <data name="SUBJECT_PASSWORD_CHANGED" xml:space="preserve">
+    <value>Contraseña Cambiada Exitosamente</value>
+  </data>
+  <data name="SUBJECT_TEMPORARY_PASSWORD" xml:space="preserve">
+    <value>Cuenta Creada - Contraseña Temporal</value>
+  </data>
+  <data name="USER_PERMISSIONS_RETRIEVED" xml:space="preserve">
+    <value>Permisos del usuario obtenidos exitosamente</value>
+  </data>
+</root>
